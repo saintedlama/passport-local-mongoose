@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [9.2.2](https://github.com/saintedlama/passport-local-mongoose/compare/v9.2.1...v9.2.2) (2026-12-13)
+
+
+### Bug Fixes
+
+* **package:** declare mongoose as a peer dependency ([#429](https://github.com/saintedlama/passport-local-mongoose/issues/429)) ([7b91240](https://github.com/saintedlama/passport-local-mongoose/commit/7b91240a4df2f47a610fc8e71ffb1c707e7973d4)), closes [#427](https://github.com/saintedlama/passport-local-mongoose/issues/427)
+
 ## [9.2.1](https://github.com/saintedlama/passport-local-mongoose/compare/v9.2.0...v9.2.1) (2026-10-03)
 
 
