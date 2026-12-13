@@ -22,6 +22,9 @@
   "dependencies": {
     "passport-local": "^1.0.0"
   },
+  "peerDependencies": {
+    "mongoose": "^9.0.0"
+  },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/debug": "^4.1.13",
